@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+.idea/
+.vscode/
+*.mp3
+*.wav
+temp_target.mp3

@@ -1,0 +1,11 @@
+transformers
+pyaudio
+eng_to_ipa
+Levenshtein
+numpy
+colorama
+gTTS
+librosa
+soundfile
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
